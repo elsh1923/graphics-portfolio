@@ -17,7 +17,7 @@ export default function Section({ children, id, className, title, subtitle }: Se
     <section id={id} className={cn('py-24 px-6 md:px-12', className)}>
       <div className="max-w-7xl mx-auto">
         {(title || subtitle) && (
-          <div className="mb-16">
+          <div className="mb-16 text-center flex flex-col items-center">
             {subtitle && (
               <motion.span
                 initial={{ opacity: 0, y: 20 }}
@@ -44,7 +44,7 @@ export default function Section({ children, id, className, title, subtitle }: Se
               whileInView={{ scaleX: 1 }}
               viewport={{ once: true }}
               transition={{ delay: 0.3, duration: 0.8 }}
-              className="h-1 w-20 bg-accent origin-left"
+              className="h-1 w-20 bg-accent origin-center"
             />
           </div>
         )}
